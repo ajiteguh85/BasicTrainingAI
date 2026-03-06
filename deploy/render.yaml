@@ -1,0 +1,25 @@
+# ============================================================
+# Render.com Deployment Configuration
+# Free tier: 512MB RAM, sleeps after 15 min inactivity
+# For production use: upgrade to $7/month plan
+# ============================================================
+
+services:
+  - type: worker
+    name: ai-agent-chatbot
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python src/channels/telegram_bot.py
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false   # Set in Render dashboard
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false   # Set in Render dashboard
+      - key: BOT_NAME
+        value: Aria
+      - key: APP_ENV
+        value: production
+      - key: CHROMA_DB_PATH
+        value: ./data/chroma_db
+      - key: EMBEDDING_MODEL
+        value: all-MiniLM-L6-v2

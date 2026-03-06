@@ -1,0 +1,50 @@
+# Environment
+.env
+*.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Data & DB (generated)
+data/chroma_db/
+data/faiss_index/
+logs/
+*.log
+
+# Credentials
+credentials/
+*.json
+!data/*.json
+!deploy/*.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# WhatsApp session
+.wwebjs_auth/
+session/

@@ -1,0 +1,64 @@
+{
+  "faqs": [
+    {
+      "question": "What products do you sell?",
+      "answer": "We sell premium quality apparel including hoodies, t-shirts, caps, mugs, and accessories. All products are available in various sizes and colors. Visit our catalog for the full range."
+    },
+    {
+      "question": "What are your business hours?",
+      "answer": "We operate Monday to Saturday from 09:00 to 21:00 WIB, and Sunday from 10:00 to 18:00 WIB. Orders can be placed through this chat at any time."
+    },
+    {
+      "question": "How do I place an order?",
+      "answer": "To place an order: 1) Tell us what product, size, and color you want. 2) We'll confirm stock availability. 3) We'll send payment details (bank transfer or e-wallet). 4) Send proof of payment. 5) We'll ship within 1-2 business days."
+    },
+    {
+      "question": "What payment methods do you accept?",
+      "answer": "We accept: Bank Transfer (BCA, Mandiri, BRI, BNI), E-wallet (GoPay, OVO, Dana, ShopeePay), and COD (Cash on Delivery) for selected areas."
+    },
+    {
+      "question": "How long does delivery take?",
+      "answer": "Delivery times depend on your location: Jakarta: 1-2 days, Java: 2-3 days, Outside Java: 3-5 days, Remote areas: 5-7 days. We ship via JNE, J&T, and SiCepat."
+    },
+    {
+      "question": "What is your return policy?",
+      "answer": "We accept returns within 7 days of delivery if: the item is defective or damaged, wrong size/color was sent, or the item doesn't match the description. Items must be unused and in original packaging. Contact us with photos of the issue."
+    },
+    {
+      "question": "Do you offer free shipping?",
+      "answer": "Yes! Free shipping for orders above Rp 300,000 to all locations in Indonesia. For orders below Rp 300,000, shipping fee is calculated based on your location."
+    },
+    {
+      "question": "How do I track my order?",
+      "answer": "Once your order ships, we'll send you a tracking number via this chat. You can track using: JNE: jne.co.id, J&T: jet.co.id, SiCepat: sicepat.com. Or just ask me your order ID and I'll check it for you!"
+    },
+    {
+      "question": "Do you offer custom printing or embroidery?",
+      "answer": "Yes! We offer custom services: Logo printing (minimum 10 pcs), Custom embroidery (minimum 5 pcs), Custom packaging for resellers. Contact us for custom quotes — minimum order and prices vary."
+    },
+    {
+      "question": "Are there any ongoing promotions?",
+      "answer": "We regularly run promotions! Current offers: Use code WELCOME10 for 10% off your first order, Buy 3 get 1 free on selected items, Free shipping on orders above Rp 300,000. Ask me 'What are current promotions?' for the latest deals."
+    },
+    {
+      "question": "What sizes are available?",
+      "answer": "Our apparel comes in sizes: S (Small), M (Medium), L (Large), XL (Extra Large), XXL (Double XL), and XXXL (Triple XL) for selected items. Size charts are available on request."
+    },
+    {
+      "question": "Can I become a reseller?",
+      "answer": "Absolutely! We have a reseller program with special wholesale prices: Bronze (min 10 pcs): 15% discount, Silver (min 25 pcs): 25% discount, Gold (min 50 pcs): 35% discount. Contact us for the reseller registration form."
+    },
+    {
+      "question": "Do you ship internationally?",
+      "answer": "Currently we ship within Indonesia only. For international orders, please contact us directly to discuss options and shipping costs via DHL or EMS Pos Indonesia."
+    },
+    {
+      "question": "What if I received the wrong item?",
+      "answer": "We're sorry for the inconvenience! Please take a photo of the wrong item and contact us immediately. We'll arrange a replacement or full refund at no extra cost to you. This process usually takes 3-5 business days."
+    },
+    {
+      "question": "How do I contact customer support?",
+      "answer": "You can reach us through: This Telegram chat (fastest response), WhatsApp: +62-xxx-xxxx-xxxx, Email: support@mybusiness.com, Instagram: @mybusiness. We respond within 5 minutes during business hours."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+MY AWESOME STORE — STANDARD OPERATING PROCEDURES (SOP)
+========================================================
+Last Updated: January 2025
+
+1. ORDER PROCESSING
+-------------------
+- All orders must be confirmed within 30 minutes during business hours
+- Payment verification required before processing
+- Orders received before 2 PM are shipped same day
+- Orders after 2 PM are shipped next business day
+- Customer receives tracking number within 2 hours of shipment
+
+2. CUSTOMER SERVICE STANDARDS
+------------------------------
+- Respond to all messages within 5 minutes during business hours (9 AM - 9 PM)
+- Outside hours, auto-reply is set. Human responds next morning.
+- Always greet customer by name if known
+- Use polite language (Bapak/Ibu in Indonesian)
+- Never argue with customers. Escalate difficult cases to manager.
+- Goal: resolve 95% of issues in first contact
+
+3. RETURN & REFUND POLICY
+--------------------------
+- Returns accepted within 7 days of delivery receipt
+- Eligible returns: defective items, wrong items, size exchange
+- Not eligible: change of mind, used items, sale items
+- Full refund for defective/wrong items (including return shipping)
+- Size exchange: customer pays return shipping, we pay re-delivery
+- Refund processed within 3-5 business days after item received
+
+4. INVENTORY MANAGEMENT
+------------------------
+- Stock alerts triggered when below 10 units
+- Priority restock for items with pending orders
+- Out-of-stock items: notify waiting list within 24 hours of restock
+- Quality check on all incoming stock (random 10% sample inspection)
+
+5. SHIPPING GUIDELINES
+-----------------------
+- Primary courier: JNE Regular (most areas)
+- Heavy items (>2kg): J&T Cargo for cost efficiency
+- Urgent orders: SiCepat BEST (same-day delivery available in Java)
+- Fragile items (mugs, etc.): Double wrapped, fragile sticker applied
+- Free shipping threshold: Rp 300,000 total order value
+
+6. COMPLAINT HANDLING
+----------------------
+Step 1: Acknowledge the complaint with empathy
+Step 2: Apologize sincerely (even if not our fault)
+Step 3: Investigate the issue (check order logs, photos)
+Step 4: Offer solution (replacement, refund, or discount voucher)
+Step 5: Follow up after resolution
+Step 6: Log complaint in CRM for pattern analysis
+
+7. ESCALATION PROTOCOL
+-----------------------
+Escalate to human manager when:
+- Customer explicitly requests human agent
+- Order value > Rp 500,000
+- Legal threats or fraud suspicion
+- 3 or more complaints from same customer
+- Defect affecting multiple orders (potential batch issue)
+- Media/press inquiries
+
+8. SOCIAL MEDIA & REPUTATION
+-----------------------------
+- Respond to all reviews (positive and negative) within 24 hours
+- Never delete negative comments — respond professionally
+- Screenshot positive reviews for marketing use (with permission)
+- Escalate viral negative posts to management within 1 hour
+
+9. RESELLER PROGRAM
+-------------------
+Bronze Reseller (10-24 pcs/month): 15% off catalog price
+Silver Reseller (25-49 pcs/month): 25% off catalog price
+Gold Reseller (50+ pcs/month): 35% off + free shipping all orders
+Resellers get dedicated WhatsApp support channel
+
+10. PRIVACY POLICY
+-------------------
+- Customer data is stored securely and never sold to third parties
+- Phone numbers and addresses used only for order fulfillment
+- Customers can request data deletion at any time
+- Transaction data retained for 2 years for legal compliance

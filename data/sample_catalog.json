@@ -1,0 +1,114 @@
+{
+  "store_name": "My Awesome Store",
+  "currency": "IDR",
+  "products": [
+    {
+      "id": "HDI-001",
+      "name": "Premium Hoodie",
+      "price": 199000,
+      "stock": 20,
+      "description": "High-quality cotton hoodie with fleece lining. Perfect for casual wear and outdoor activities.",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "colors": ["Black", "Navy", "Grey", "Maroon"],
+      "material": "80% Cotton, 20% Polyester",
+      "weight": 500,
+      "tags": ["hoodie", "sweater", "jaket", "outerwear"]
+    },
+    {
+      "id": "TSH-001",
+      "name": "Classic T-Shirt",
+      "price": 89000,
+      "stock": 50,
+      "description": "Comfortable everyday t-shirt made from 100% combed cotton. Soft, breathable, and durable.",
+      "sizes": ["S", "M", "L", "XL", "XXL", "XXXL"],
+      "colors": ["White", "Black", "Grey", "Navy", "Red", "Green"],
+      "material": "100% Combed Cotton",
+      "weight": 200,
+      "tags": ["tshirt", "kaos", "baju", "shirt"]
+    },
+    {
+      "id": "CAP-001",
+      "name": "Snapback Cap",
+      "price": 79000,
+      "stock": 3,
+      "description": "Stylish snapback cap with adjustable strap. One size fits most. Embroidered logo.",
+      "sizes": ["One Size"],
+      "colors": ["Black", "White", "Navy"],
+      "material": "100% Polyester",
+      "weight": 150,
+      "tags": ["cap", "topi", "hat", "snapback"]
+    },
+    {
+      "id": "MUG-001",
+      "name": "Ceramic Mug 300ml",
+      "price": 49000,
+      "stock": 30,
+      "description": "Premium ceramic mug perfect for coffee and tea. Dishwasher safe. Custom print available.",
+      "sizes": ["300ml"],
+      "colors": ["White", "Black"],
+      "material": "Ceramic",
+      "weight": 350,
+      "tags": ["mug", "cup", "gelas", "ceramic"]
+    },
+    {
+      "id": "BAG-001",
+      "name": "Tote Bag Canvas",
+      "price": 59000,
+      "stock": 0,
+      "description": "Eco-friendly canvas tote bag. Strong handles, spacious interior. Great for shopping or daily use.",
+      "sizes": ["35x40cm"],
+      "colors": ["Natural", "Black"],
+      "material": "100% Canvas Cotton",
+      "weight": 200,
+      "tags": ["bag", "tas", "tote", "canvas"]
+    },
+    {
+      "id": "SWP-001",
+      "name": "Sweatpants",
+      "price": 149000,
+      "stock": 15,
+      "description": "Comfortable jogger sweatpants with elastic waistband and drawstring. Ideal for lounging and light exercise.",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "colors": ["Grey", "Black", "Navy"],
+      "material": "80% Cotton, 20% Polyester",
+      "weight": 400,
+      "tags": ["sweatpants", "jogger", "celana", "pants"]
+    }
+  ],
+  "promotions": [
+    {
+      "name": "Welcome Discount",
+      "description": "Get 10% off your first order!",
+      "code": "WELCOME10",
+      "discount_percent": 10,
+      "valid_until": "2025-12-31",
+      "min_order": 100000
+    },
+    {
+      "name": "Buy More Save More",
+      "description": "Buy 3 items, get 1 FREE! Mix and match any items.",
+      "code": "BUY3GET1",
+      "valid_until": "2025-06-30",
+      "min_order": 0
+    },
+    {
+      "name": "Flash Sale Weekend",
+      "description": "15% off all hoodies and sweatpants every weekend!",
+      "code": "WEEKEND15",
+      "discount_percent": 15,
+      "valid_until": "2025-12-31",
+      "min_order": 150000
+    }
+  ],
+  "promo_codes": {
+    "WELCOME10": 10,
+    "WEEKEND15": 15,
+    "VIP20": 20,
+    "RESELLER25": 25
+  },
+  "shipping": {
+    "free_shipping_threshold": 300000,
+    "base_shipping_fee": 15000,
+    "couriers": ["JNE", "J&T", "SiCepat", "Anteraja"]
+  }
+}

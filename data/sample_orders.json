@@ -1,0 +1,49 @@
+{
+  "orders": [
+    {
+      "id": "ORD-12345",
+      "user_id": "user_001",
+      "items": "1x Premium Hoodie (L, Black)",
+      "total": 199000,
+      "date": "2025-01-15",
+      "status": "shipped",
+      "tracking_no": "JNE2025011501234",
+      "courier": "JNE",
+      "estimated_delivery": "2025-01-17 to 2025-01-18"
+    },
+    {
+      "id": "ORD-12346",
+      "user_id": "user_002",
+      "items": "2x Classic T-Shirt (M, White), 1x Snapback Cap",
+      "total": 257000,
+      "date": "2025-01-16",
+      "status": "processing",
+      "tracking_no": null,
+      "courier": null,
+      "estimated_delivery": "2025-01-19 to 2025-01-20"
+    },
+    {
+      "id": "ORD-12347",
+      "user_id": "user_003",
+      "items": "1x Ceramic Mug, 1x Tote Bag Canvas",
+      "total": 108000,
+      "date": "2025-01-10",
+      "status": "delivered",
+      "tracking_no": "SCPOO12345678901",
+      "courier": "SiCepat",
+      "estimated_delivery": "2025-01-13",
+      "delivered_date": "2025-01-13"
+    },
+    {
+      "id": "ORD-12348",
+      "user_id": "user_004",
+      "items": "1x Sweatpants (L, Grey)",
+      "total": 149000,
+      "date": "2025-01-17",
+      "status": "pending",
+      "tracking_no": null,
+      "courier": null,
+      "estimated_delivery": null
+    }
+  ]
+}

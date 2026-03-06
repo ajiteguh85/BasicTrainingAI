@@ -1,0 +1,25 @@
+# ============================================================
+# Docker Compose — Local development / self-hosted deployment
+# Usage: docker-compose up -d
+# ============================================================
+
+version: '3.8'
+
+services:
+  chatbot:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    container_name: ai-agent-chatbot
+    restart: unless-stopped
+    env_file:
+      - ../.env
+    volumes:
+      - chatbot_data:/app/data
+      - chatbot_logs:/app/logs
+    environment:
+      - APP_ENV=production
+
+volumes:
+  chatbot_data:
+  chatbot_logs:
